@@ -1,0 +1,104 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(239, 239, 239);
+}
+
+.header {
+  margin-top: 10%;
+  margin-left: 17%;
+  align-self: flex-start;
+  font-size: xx-large;
+  display: flex;
+  align-items: center;
+}
+
+#logo {
+  height: 40px;
+  width: 45px;
+}
+
+h1 {
+  text-transform: uppercase;
+  font-size: xx-large;
+  color: rgb(5, 43, 29);
+  margin-left: 15px;
+}
+
+#input {
+  border: 1px solid #000;
+  border-radius: 8px;
+  min-height: 220px;
+  padding: 8px;
+  width: 900px;
+  margin-top: 50px;
+  align-self: flex-start;
+  margin-left: 17%;
+}
+
+.toolbar {
+  margin-bottom: 10px;
+  align-self: flex-start;
+  margin-left: 17%;
+}
+
+button {
+  margin: 4px;
+  margin-top: 50px;
+  cursor: pointer;
+  background-color: rgb(168, 204, 7);
+  color: rgb(5, 43, 29);
+  padding: 20px;
+  font-size: medium;
+  font-weight: bold;
+  border: 2px solid white;
+  border-radius: 8px;
+}
+
+img {
+  height: 18px;
+  width: 22px;
+}
+
+button:hover {
+  background-color: rgb(188, 188, 188);
+  cursor: pointer;
+  font-size: small;
+}
+
+.tooltip {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  margin: 4px;
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  background: #f9f9f9;
+
+}
+
+.tooltip .tooltiptext {
+  visibility: hidden;
+  width: max-content;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 4px 8px;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+  font-size: 12px;
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+  font-size: small;
+}
